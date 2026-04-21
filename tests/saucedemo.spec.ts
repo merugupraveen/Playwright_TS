@@ -20,11 +20,7 @@ test('Add product to cart', async ({ page }) => {
     await page.getByRole('button', { name: 'Add to Cart' }).click();
 
     //   await new Promise(resolve => setTimeout(resolve, 5000)); // waits for 2 seconds
-    await expect(page.getByRole('link', { name: /^My Cart/ }).locator('#cart-target-desktop')).toContainText((cart + 1).toString());
+    await expect(page.getByRole('link', { name: /^My Cart/ }).locator('#cart-target-desktop')).toContainText((cart + 2).toString());
 
 })
 
-
-// try flakyness
-// data parametrization
-// parallel tests
